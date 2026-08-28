@@ -7,6 +7,9 @@ It automatically detects errors and warnings, groups recurring problems,
 calculates a system health score, stores analysis history, and generates
 actionable troubleshooting insights.
 
+[🚀 Live Demo](https://logguard-jqgz4xtuw4sdnpmsdp23vf.streamlit.app/)
+
+
 ## ✨ Features
 
 - 📊 Interactive monitoring dashboard
