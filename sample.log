@@ -1,0 +1,12 @@
+2026-08-28 09:15:21 INFO User login successful
+2026-08-28 09:16:03 INFO Dashboard loaded
+2026-08-28 09:18:42 WARNING High memory usage detected
+2026-08-28 09:20:15 ERROR Database connection failed
+2026-08-28 09:21:33 INFO User retrying database connection
+2026-08-28 09:22:01 ERROR Database connection failed
+2026-08-28 09:25:47 WARNING Disk space running low
+2026-08-28 09:27:12 ERROR Authentication failed
+2026-08-28 09:29:54 INFO User login successful
+2026-08-28 09:31:18 ERROR File not found
+2026-08-28 09:35:40 WARNING High memory usage detected
+2026-08-28 09:38:22 ERROR Authentication failed
